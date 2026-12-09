@@ -11,7 +11,7 @@
     "vendor:babylon": "mkdir -p js/lib && cp node_modules/babylonjs/babylon.js js/lib/babylon.js"
   },
   "dependencies": {
-    "ws": "^8.21.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "babylonjs": "^9.11.0",
